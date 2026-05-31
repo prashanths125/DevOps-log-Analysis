@@ -1,0 +1,11 @@
+[project]
+name = "devops-log-analyzer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "crewai>=1.14.5",
+    "crewai-tools>=1.14.5",
+    "exa-py>=2.13.0",
+]
